@@ -1,0 +1,43 @@
+﻿lake : warning: belyi: repository '<workdir>\oai_repo\lean\.lake/packages\belyi' has local 
+changes
+At line:4 char:1
++ lake -d '<workdir>\oai_repo\lean' build OAI.Nu ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: belyi:...s local changes:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+warning: formal-schemes: repository '<workdir>\oai_repo\lean\.lake/packages\formal-schemes' has 
+local changes
+warning: elliptic-curves: repository '<workdir>\oai_repo\lean\.lake/packages\elliptic-curves' 
+has local changes
+warning: tempered-fundamental-groups: repository 
+'<workdir>\oai_repo\lean\.lake/packages\tempered-fundamental-groups' has local changes
+warning: oka: repository '<workdir>\oai_repo\lean\.lake/packages\oka' has local changes
+warning: orbicurve-cores: repository '<workdir>\oai_repo\lean\.lake/packages\orbicurve-cores' 
+has local changes
+warning: pi1: repository '<workdir>\oai_repo\lean\.lake/packages\pi1' has local changes
+warning: heights: repository '<workdir>\oai_repo\lean\.lake/packages\heights' has local changes
+warning: genl: repository '<workdir>\oai_repo\lean\.lake/packages\genl' has local changes
+warning: tate-curves-theta: repository 
+'<workdir>\oai_repo\lean\.lake/packages\tate-curves-theta' has local changes
+warning: iut: repository '<workdir>\oai_repo\lean\.lake/packages\iut' has local changes
+ℹ [9509/9510] Built AbcBridgeAudit (42s)
+info: AbcBridgeAudit.lean:231:0: 'AbcBridgeAudit.naturalRadical_eq_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:232:0: 'AbcBridgeAudit.eps_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:233:0: 'AbcBridgeAudit.c_pos_of_add' depends on axioms: [propext, Quot.sound]
+info: AbcBridgeAudit.lean:234:0: 'AbcBridgeAudit.coprime_pairwise_of_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:235:0: 'AbcBridgeAudit.naturalInequalityAt_iff_mem_multipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:236:0: 'AbcBridgeAudit.oai_classical_gives_exists_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:237:0: 'AbcBridgeAudit.oai_classical_gives_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:238:0: 'AbcBridgeAudit.oai_effective_gives_cutoff_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:239:0: 'AbcBridgeAudit.oai_effective_gives_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:240:0: 'AbcBridgeAudit.statement_iff_optimum_le_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:241:0: 'AbcBridgeAudit.tower_lt_heightThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:242:0: 'AbcBridgeAudit.tower_lt_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:243:0: 'AbcBridgeAudit.statement_of_oai_plus_missing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:245:0: 'OAI.NumberTheory.ABC.abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:246:0: 'OAI.NumberTheory.ABC.abc.variants.lt_constant_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:247:0: 'OAI.NumberTheory.ABC.Effective.explicit_abc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:248:0: 'OAI.NumberTheory.ABC.Effective.optimal_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcBridgeAudit.lean:249:0: 'OAI.NumberTheory.ABC.Effective.effective_abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9510 jobs).
