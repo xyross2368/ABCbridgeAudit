@@ -53,3 +53,6 @@ Steps from `<workdir>`:
 - **Mark Prizmic (`markprizmic1-source`):** [`markprizmic1-source/oeis-conjecture-proofs`](https://github.com/markprizmic1-source/oeis-conjecture-proofs), which compiled `OAI.NumberTheory.ABC.Main` for a weakened existential statement and noted OpenAI's effective constant is much larger than Alpöge's.
 - **Wojowu:** [MathOverflow answer 519639](https://mathoverflow.net/a/519639) comparing the two towers.
 - **Authorship:** Lean written with AI help (Gemini).
+
+Small note: ## About the warnings in the log
+The 11 "has local changes" warnings are expected: openai/math's lakefile applies its own `patches/<pkg>-lean4341.patch` files to these packages for Lean v4.34.1. Each package was checked against its pinned rev and its patch file, with no other changes. The NativeCommandError block is PowerShell wrapping Lake's stderr; the build exited with code 0.
